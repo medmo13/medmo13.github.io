@@ -5,7 +5,7 @@ role: Postdoc Researcher | Computational Physics & Materials Science
 bio: |
   Postdoctoral-level computational scientist with broad expertise spanning first-principles materials modeling,
   multiscale simulations, data-driven methods, and experimental characterization interfaces.
-  Authorized 17 peer-reviewed journal articles and 14 international conference presentations.
+  Authored 17 peer-reviewed journal articles and 14 international conference presentations.
 
 interests:
   - First-principles materials modeling
