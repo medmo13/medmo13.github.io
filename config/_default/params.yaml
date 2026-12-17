@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: "Computational Physics & Materials Science | Data-Driven Modeling"
     # Site meta description for search engines and social sharing
-    description: "Portfolio of Mohammed Benaissa, Ph.D. - Specialist in Computational Physics, Materials Science, and Data-Driven Modeling."
+    description: "Portfolio of Mohammed Benaissa - Computational Researcher in Physics, Materials Science, and Data-Driven Modeling."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       twitter: "MakeOwnable"              # Twitter/X handle for Twitter Cards (without @)
