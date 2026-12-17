@@ -42,7 +42,7 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        Postdoctoral computational scientist specializing in first-principles materials modeling, multiscale simulations, and data-driven methods. My research focuses on deep learning models for predicting spectral properties of molecules and materials, and accelerating materials discovery using Bayesian optimization and genetic algorithms.
+        Computational researcher specializing in first-principles materials modeling, multiscale simulations, and data-driven methods. My research focuses on deep learning models for predicting spectral properties of molecules and materials, and accelerating materials discovery using Bayesian optimization and genetic algorithms.
 
         I integrate theory, simulation, and experiment to understand and design functional materials for renewable energy and semiconductor technologies.
 
