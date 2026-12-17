@@ -1,9 +1,9 @@
 ---
 title: Mohammed Benaissa
-role: Postdoc Researcher | Computational Physics & Materials Science
+role: Computational Researcher | Computational Physics & Materials Science
 
 bio: |
-  Postdoctoral-level computational scientist with broad expertise spanning first-principles materials modeling,
+  Computational researcher with broad expertise spanning first-principles materials modeling,
   multiscale simulations, data-driven methods, and experimental characterization interfaces.
   Authored 17 peer-reviewed journal articles and 14 international conference presentations.
 
@@ -16,10 +16,6 @@ interests:
 
 education:
   courses:
-  - course: Ph.D. in Physics (Condensed Matter & Semiconductor Physics)
-    institution: University of Abou Bakr Belkaïd, Tlemcen, Algeria
-    year: 2021
-
   - course: M.Sc. in Condensed Matter Physics
     institution: University of Abou Bakr Belkaïd, Tlemcen, Algeria
     year: 2017
@@ -37,7 +33,7 @@ work:
     company_url: ''
     company_logo: ''
     location: Algeria
-    title: Postdoc Researcher
+    title: Computational Researcher
     date_start: '2025-11-01'
     date_end: ''
     summary: |
@@ -60,7 +56,7 @@ work:
     company_url: ''
     company_logo: ''
     location: Tlemcen, Algeria
-    title: PRFU Research Grant – Doctoral Researcher
+    title: PRFU Research Grant – Researcher
     date_start: '2019-01-01'
     date_end: '2021-12-31'
     summary: |
