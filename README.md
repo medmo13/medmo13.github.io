@@ -1,4 +1,4 @@
-# Mohammed Benaissa, Ph.D. — Academic Website
+# Mohammed Benaissa — Academic Website
 
 Source repository for my personal academic website and CV, live at **[medmo13.github.io](https://medmo13.github.io/)**.
 
